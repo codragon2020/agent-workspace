@@ -1,0 +1,12 @@
+# Environment variables — never commit real keys
+.env
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+output/
+
+# TypeScript cache
+*.tsbuildinfo

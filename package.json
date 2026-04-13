@@ -1,0 +1,17 @@
+{
+  "name": "agent-workspace",
+  "version": "1.0.0",
+  "description": "AI agent development workspace",
+  "scripts": {
+    "research": "ts-node scripts/research.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^17.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
